@@ -1,6 +1,5 @@
-# 🛡️ DIO Agent - Mentor de Cibersegurança
+Skill de Agente
 
-Evolução do [DIO Agent](https://github.com) transformado em um especialista em AppSec e Cibersegurança defensiva, desenvolvido como desafio de projeto da DIO.
 
 ## 🎯 A Especialização e o Porquê
 O agente foi adaptado para atuar como um **mentor de segurança da informação**. Em vez de entregar códigos prontos ou comandos imediatos, ele investiga o contexto do ambiente, avalia **impacto, probabilidade e severidade**, e guia o estudante na mitigação de vulnerabilidades de forma analítica e segura.
